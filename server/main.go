@@ -3,15 +3,17 @@ package main
 import (
 	"net/http"
 
+	"github.com/gin-contrib/cors"
 	"github.com/gin-gonic/gin"
 )
 
 func main() {
-	router := gin.Default()
-	router.GET("/", func(c *gin.Context) {
+	server := gin.Default()
+	server.Use(cors.Default())
+	server.GET("/", func(c *gin.Context) {
 		c.JSON(http.StatusOK, gin.H{
 			"message": "muehehe",
 		})
 	})
-	router.Run() // listens on 0.0.0.0:8080 by default
+	server.Run() // listens on 0.0.0.0:8080 by default
 }

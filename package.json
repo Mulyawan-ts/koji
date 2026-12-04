@@ -4,7 +4,7 @@
 	"description": "",
 	"main": "index.js",
 	"scripts": {
-		"test": "tsx bin/koji.ts",
+		"test": "vitest run",
 		"koji": "tsx bin/koji.ts",
 		"build": "tsc",
 		"dev": "tsx --watch bin/koji.ts",

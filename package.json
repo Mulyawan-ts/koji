@@ -1,26 +1,34 @@
 {
-  "name": "koji",
-  "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
-  "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
-  },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
-  "devEngines": {
-    "packageManager": {
-      "name": "pnpm",
-      "version": "12.25.1",
-      "onFail": "download"
-    }
-  },
-  "packageManager": "pnpm@12.25.1",
-  "type": "module",
-  "devDependencies": {
-    "@types/node": "^26.6.11",
-    "tsx": "^4.23.15",
-    "typescript": "^7.0.2"
-  }
+	"name": "koji",
+	"version": "0.1.0",
+	"description": "",
+	"main": "index.js",
+	"scripts": {
+		"test": "tsx bin/koji.ts",
+		"koji": "tsx bin/koji.ts",
+		"build": "tsc",
+		"dev": "tsx --watch bin/koji.ts",
+		"lint": "biome lint src/ bin/",
+		"format": "biome format --write src/ bin/",
+		"check": "biome check src/ bin/",
+		"check:fix": "biome check --write src/ bin/"
+	},
+	"keywords": [],
+	"author": "",
+	"license": "ISC",
+	"devEngines": {
+		"packageManager": {
+			"name": "pnpm",
+			"version": "12.25.1",
+			"onFail": "download"
+		}
+	},
+	"packageManager": "pnpm@12.25.1",
+	"type": "module",
+	"devDependencies": {
+		"@biomejs/biome": "^2.6.9",
+		"@types/node": "^26.6.11",
+		"tsx": "^4.23.15",
+		"typescript": "^7.0.2"
+	}
 }

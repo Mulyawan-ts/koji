@@ -1,0 +1,27 @@
+# 1. Hasil Build - Jangan di-commit, ini bisa di-build lagi
+dist/
+build/
+
+
+# 2. Dependencies - Jangan di-commit, ini bisa di-install lagi
+node_modules/
+pnpm-lock.yaml
+package-lock.json
+bun.lockb
+.yarn/
+
+# 3. File Sampah Dari Editor / OS - Jangan di-commit
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.log
+*.local
+.env
+.env.local
+
+# 4. File Test / Cache Koji - Ini hasil jalanin Koji, bukan kode-nya
+.koji/
+koji-report.json
+koji-report.html
+coverage/
